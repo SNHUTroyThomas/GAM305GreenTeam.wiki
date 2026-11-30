@@ -96,3 +96,5 @@ To stay on schedule for Final Release, the team should prioritize the following:
 The remaining development schedule should prioritize completing unfinished Beta functionality first, followed by dedicated testing and refinement before the Final Release deadline.
 
 Overall, the team has made meaningful progress despite encountering technical and organizational setbacks. Moving forward, maintaining consistent communication, managing project assets carefully, and prioritizing integration and quality assurance will be essential to delivering a stable and complete final product.
+
+Credit: Troy, Daylen, Andrew
