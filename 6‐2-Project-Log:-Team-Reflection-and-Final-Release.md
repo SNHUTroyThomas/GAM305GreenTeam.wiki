@@ -73,3 +73,5 @@ Overall, I would repeat our collaborative development approach because it allowe
 ---
 
 **Final Evaluation:** The team has made meaningful progress in transforming the project into a more complete gaming experience. By continuing to communicate, collaborate on programming and environmental assets, and incorporate QA feedback, we were able to improve the overall quality of the Beta and move closer to a polished final release.
+
+Credit: Troy, Daylen, Andrew
